@@ -34,3 +34,6 @@
 .section-cavanilighting .col.codien .button{margin-bottom:0}
 .section-cavanilighting .col.codien .button{min-height:4.4em}
 .section-cavanilighting .col.codien>.col-inner{height:100%}
+.hotline-bar{width:auto!important;white-space:nowrap}
+.hotline-bar>a{display:inline!important}
+.section-cavanilighting .col.codien .img-inner img{object-fit:contain}
